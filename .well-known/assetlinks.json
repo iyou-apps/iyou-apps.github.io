@@ -4,15 +4,7 @@
     "target": {
       "namespace": "android_app",
       "package_name": "com.iyou.playlogger",
-      "sha256_cert_fingerprints": ["REPLACE_WITH_PLAY_APP_SIGNING_SHA256", "REPLACE_WITH_UPLOAD_OR_DEBUG_SHA256"]
-    }
-  },
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "com.iyou.playlogger.dev",
-      "sha256_cert_fingerprints": ["REPLACE_WITH_DEBUG_SHA256"]
+      "sha256_cert_fingerprints": ["B7:63:97:CF:27:FE:87:4C:D8:17:05:73:79:08:E7:24:BD:3D:C1:A0:91:C8:47:AA:4E:62:98:A0:86:6C:47:5D"]
     }
   }
 ]
