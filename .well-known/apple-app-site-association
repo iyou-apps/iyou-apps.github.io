@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["GFFJDUZQK5.com.iyou.playlogger", "GFFJDUZQK5.com.iyou.playlogger.develop"],
+        "components": [{ "/": "/i/*", "comment": "Circle invites (partner-finder.md rev 34f)" }]
+      }
+    ]
+  }
+}
